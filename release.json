@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "date": "2026-12-15",
+  "ipa_url": "https://github.com/yuska077/cardmuse-ios/releases/download/v1.0.0/CardMuse-1.0.0.ipa",
+  "ipa_size": 761454,
+  "ipa_size_label": "0.8 MB",
+  "ipa_sha256": "3531348bf4d1abc58edfa21c443c4e64bcd848fc5e2c568fb25bf7648b2bcf13",
+  "source_url": "https://github.com/yuska077/cardmuse-ios",
+  "notes": "First release: onboarding, design studio, access codes, purchased designs and restore."
+}

@@ -1,0 +1,44 @@
+name: CardMuse
+options:
+  bundleIdPrefix: app.cardmuse
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    INFOPLIST_FILE: Info.plist
+    PRODUCT_BUNDLE_IDENTIFIER: app.cardmuse.ios
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: "366X2J79M6"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+
+targets:
+  CardMuse:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+        type: group
+      - path: Resources
+        type: group
+      - path: Assets.xcassets
+    settings:
+      base:
+        PRODUCT_NAME: CardMuse
+        PRODUCT_BUNDLE_IDENTIFIER: app.cardmuse.ios
+        INFOPLIST_FILE: Info.plist
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Shim/CardMuse-Bridging-Header.h
+        OTHER_LINKER_FLAGS: "-lsqlite3"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    preBuildScripts:
+      - name: "License Notice"
+        script: |
+          echo "CardMuse iOS — GPL-3.0"
+          echo "Based on Facet by huamidev (github.com/huami1314/Facet)"
+        basedOnDependencyAnalysis: false
