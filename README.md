@@ -6,16 +6,15 @@ Based on [Facet](https://github.com/huami1314/Facet) by huamidev (GPL-3.0).
 
 ## How it works
 
-1. **Design** your card in the [CardMuse studio](https://cardmuse.app) — free PNG export
+1. **Export** a PNG design for your Wallet card
 2. **Transfer** the PNG to your iPhone (AirDrop, iCloud, Files, or any messenger)
 3. **Open CardMuse iOS**, pick your Wallet card, select the PNG
 4. **Crop and apply** — done in 2 taps
 
 ## Why this exists
 
-Apple patched AirTraffic (the USB sync method all desktop tools use) in iOS 27.2 beta 3.  
-The CardMuse app for Mac and Windows covers iOS 18 to 27.0.  
-This iPhone app runs on iOS 27.0 to 27.3 and writes on the device using hotd0g (on-device sandbox escape).
+Apple patched AirTraffic (the USB sync method desktop tools use for Wallet card sync) in iOS 27.2 beta 3.
+This app runs on iOS 27.0 to 27.3 and writes on the device using hotd0g (on-device sandbox escape).
 
 ## Build
 
@@ -52,8 +51,6 @@ You install the app once from a Mac or Windows PC:
 1. Download the CardMuse `.ipa` file from the [releases](https://github.com/yuska077/cardmuse-ios/releases).
 2. Open [iloader](https://iloader.app/), sign in with a free Apple ID, connect the iPhone and click Import IPA.
 3. On the iPhone, turn on Developer Mode and trust your Apple ID in Settings.
-
-Full guide with pictures: https://cardmuse.app/ios
 
 No jailbreak required.
 
