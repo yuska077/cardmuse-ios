@@ -14,7 +14,7 @@ Based on [Facet](https://github.com/huami1314/Facet) by huamidev (GPL-3.0).
 ## Why this exists
 
 Apple patched AirTraffic (the USB sync method desktop tools use for Wallet card sync) in iOS 27.2 beta 3.
-This app runs on iOS 27.0 to 27.3 and writes on the device using hotd0g (on-device sandbox escape).
+This app runs on iOS 27.0 to 27.3 and applies the artwork on the iPhone itself, with the same open-source method as Facet (hotd0g).
 
 ## Build
 
@@ -36,7 +36,7 @@ open CardMuse.xcodeproj
 
 The app checks the running iOS version on launch and before every apply:
 
-- **iOS 27.0 to 27.3**: supported, writes on the device via hotd0g.
+- **iOS 27.0 to 27.3**: supported, the artwork is applied on the device itself (hotd0g, the same open-source method as Facet).
 - **iOS 18 to 27.0**: use the CardMuse app for Mac or Windows instead.
 - OS in range but the on-device writer is unreachable (build not signed for it,
   or Wallet access refused): the app says so and asks you to install it again
